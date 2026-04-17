@@ -52,9 +52,9 @@ Cocoro Letter（手紙・カード文章生成 + デザイン + PDF出力）の�
 | 文章生成 | Anthropic API（claude-sonnet-4-6） |
 | 画像出力 | Canvas API（ブラウザ側） |
 | Storage | Cloudflare R2 |
+| DB | Cloudflare D1（SQLite互換） |
 | Auth | Firebase Auth（Google） |
 | 決済 | Stripe |
-| DB | Supabase |
 
 ---
 
